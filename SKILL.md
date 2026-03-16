@@ -46,7 +46,7 @@ To start, please install these apps on OfficeX:
 
 1. Competitor Comparison SEO (https://officex.app/store/en/app/competitor-comparison-seo/)
 2. Blog Publish (https://officex.app/store/en/app/blog-publish/)
-3. X Authority Builder (https://officex.app/store/en/app/daily-x-authority/)
+3. X Authority Builder (https://officex.app/store/en/app/x-authority-builder/)
 4. LinkPop (https://officex.app/store/en/app/link-pop/)
 5. Startup Directory Bot (https://officex.app/store/en/app/startup-directory-bot/)
 
@@ -75,7 +75,7 @@ Prioritize keywords that are high value (relevant to the customer's product, hig
 Use Blog Publish (https://officex.app/store/en/app/blog-publish/) to create blog posts and articles targeting the priority keywords from step 2. Each blog post should target one primary keyword and a few related secondary keywords. The content should be valuable and answer the searcher's intent — not just keyword-stuffed filler. AI can help generate these articles, but make sure the content is genuinely useful. Publish consistently — aim for multiple posts per week to build momentum.
 
 **X Authority Builder for social SEO signals:**
-Use X Authority Builder (https://officex.app/store/en/app/daily-x-authority/) to generate 2-3 expert tweets per day incorporating the SEO keywords found in step 2. This serves a dual purpose: it builds the customer's authority on X (which helps with all other playbooks like X One Shot Funnel), AND it creates social signals around the target keywords. Tweets that perform well on X also indicate which topics and "magic words" resonate with the audience — use those insights to inform blog content. High-engagement tweets can be expanded into full blog posts.
+Use X Authority Builder (https://officex.app/store/en/app/x-authority-builder/) to generate 2-3 expert tweets per day incorporating the SEO keywords found in step 2. This serves a dual purpose: it builds the customer's authority on X (which helps with all other playbooks like X One Shot Funnel), AND it creates social signals around the target keywords. Tweets that perform well on X also indicate which topics and "magic words" resonate with the audience — use those insights to inform blog content. High-engagement tweets can be expanded into full blog posts.
 
 4. Fourth, build backlinks to boost rankings. Content alone isn't enough — backlinks tell Google that other sites trust your content, which boosts your rankings.
 
